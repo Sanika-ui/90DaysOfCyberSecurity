@@ -90,7 +90,7 @@ New to the plan? Read this first, then jump to [Day 1](#day-1-7-network).
 - Watch videos from Professor Messer's [N10-009 Playlist](https://youtube.com/playlist?list=PLG49S3nxzAnl_tQe3kvnmeMid0mjF8Le8&si=3rUsqmrdsNK3izh6)
 - Complete any related practice questions or exercises.
 - Progress:-
-  Day 1 - [x]
+  Day 1 - [x] Dec 28
   Day 2 - []
   Day 3 - []
   Day 4 - []
