@@ -91,7 +91,7 @@ New to the plan? Read this first, then jump to [Day 1](#day-1-7-network).
 - Complete any related practice questions or exercises.
 - Progress:-
   Day 1 - [x] Dec 28
-  Day 2 - []
+  Day 2 - [x] Dec 29
   Day 3 - []
   Day 4 - []
   Day 5 - []
